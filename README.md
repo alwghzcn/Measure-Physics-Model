@@ -27,7 +27,7 @@ The law is an identity to be read, not a differential equation to be solved. The
 
 | File | Content |
 |---|---|
-| `mpm_main_final.tex` | Final manuscript source (LaTeX, `amsart`). |
+| `Wang_MPM.pdf` | Final manuscript source (pdf). |
 | `README.md` | This file: title, fixed content, archive DOI and the license notice below. |
 | `.gitignore` | TeX build artefacts (`*.aux`, `*.log`, `*.out`, `*.toc`, `*.synctex.gz`, `*.bbl`, `*.blg`). |
 
